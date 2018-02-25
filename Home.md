@@ -1,4 +1,4 @@
 Welcome to the theater wiki!
 
-- [English pages]
-- [Czech pages]
+- [English pages](404)
+- [Czech pages](404)
