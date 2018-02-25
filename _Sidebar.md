@@ -1,2 +1,2 @@
-- en
-- cz
+- [English pages](vision)
+- [Czech pages](vize)
