@@ -1,2 +1,2 @@
-- [English pages](vision)
-- [Czech pages](vize)
+- [English pages](Index-en)
+- [Czech pages](Index-cz)
