@@ -12,9 +12,9 @@ better informational and advertorial position, as well as making it easier
 to live up to and manage potential newcomers' requirements. 
 
 ### Business objectives 
-- ##### For <b style="color: red;">TTW</b> customers (users)
-    - Read information about theatre, performances, contact data
-    - Receive Theatre news
+- ##### For TTW customers (users)
+    - Get information about theatre, performances, contact data
+    - Receive TLA Theater's news
     - Possibility to reserve a seat
     - Track your reservations, tickets, payments and history - all in one place
     - Read feedback from another viewers
@@ -23,10 +23,10 @@ to live up to and manage potential newcomers' requirements.
     - Easier advertisement
     - Broader information distribution about TLA Theater and TLA itself
     - Gathering data for better marketing
-- ##### For <b style="color: red;">TTW</b> management
+- ##### For management
     - Track reservations, tickets and clients' data
     - Receive feedback
-- ##### For <b style="color: red;">TTW</b> finance
+- ##### For finance
     - Lower maintenance costs by changing ticket selling process to online-automatic
     - Raise profits due to easier online ticket buying, reservation
 
@@ -35,17 +35,18 @@ TTW is created for TLA - young and innovative organization, which has set its go
 broadening public cultural knowledge by bringing more artists, composers and musicians
 into public.
 
-TTW should contribute to that goal - TLA Theatre will set a stronger foothold in the 
-informational sector, will bring more customers and thus broader spread TLA's ideas.
+TTW should contribute to that goal - TLA Theatre will set a stronger 
+foothold in the informational sector, will bring more customers and 
+thus broader spread TLA's ideas.
 
 ### Project outputs
 TTW will be created in the form of two websites - to satisfy both customers', business'
 and managements' objectives. Both of each will be user-friendly and easy to use.
 
 ### Risks
-- TTW may become not notable enough among public and thus will fail to bring more customers,
-so offline-ticket-selling will still remain an necessity, thus leading to all of financial 
-objectives failure.
+- TTW may become not notable enough among public and thus will fail
+ to bring more customers, so offline-ticket-selling will still
+  remain an necessity, thus leading to all of financial objectives failure.
 - Gathered data might not directly lead to an increase success in marketing.
 - Similarly, user feedback might provide no useful information.
  
@@ -60,9 +61,9 @@ to about **~140%** of the current.
 ###### Team consists of
   - 1 Senior developer (Software architect)
   - 1 Business analyst
-  - 3 Junior developers/testers/sysadmin/enchanter/wizard/databaseManager/justABum
+  - 3 Junior developers
 ###### Predicted project duration
-  ~ 6 weeks (8 hours/day * 5 days/week * ~6 weeks)
+  ~ 6 weeks (8 hours/day * 5 days/week)
   
 |Reason|Cost|Description|
 |---|---:|---:|
@@ -77,6 +78,6 @@ to about **~140%** of the current.
 ##### Maintenance Cost
 |Reason|Cost (5 years)|Description|
 |---|---:|---:|
-|Server|**~2500 Czk**|2$/Month * 12 * 5|
+|Server maintenance|**~2500 Czk**|2$/Month * 12 * 5|
 |Technical Support|**6000 Czk**|100 Czk/ Month * 12 * 5|
 |Total|**~8500 Czk**||
