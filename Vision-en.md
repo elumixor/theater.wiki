@@ -1,7 +1,7 @@
 # TTW (TLA Theater's Website)
 Vision and Scope Document
 
-[Ke stažení ve formatu .docx](404)
+[Download as vision-en.docx](404)
 
 ### Project description
 After setting up a brand new theater and running few extremely successful 
