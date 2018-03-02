@@ -50,21 +50,33 @@ objectives failure.
 - Similarly, user feedback might provide no useful information.
  
 ### Finance
-##### Team consists of
- - 1 Senior developer (Software architect)
- - 1 Business analyst
- - 3 Junior developers/testers/sysadmin/enchanter/wizard/databaseManager/justABum
-##### Predicted project duration
- ~ 6 weeks (8 hours/day * 5 days/week * ~6 weeks)
+##### Expected raise in income
+Due to better advertisement and more convenient way of selling tickets wee expect 
+a raise in tickets amount to be sold at **~15-20%** rate.
+Accounting current ticket price (250 Czk, 200 Czk for students) income would grow
+to about **~140%** of the current.
  
-#### Project cost
- 
+##### Project cost
+###### Team consists of
+  - 1 Senior developer (Software architect)
+  - 1 Business analyst
+  - 3 Junior developers/testers/sysadmin/enchanter/wizard/databaseManager/justABum
+###### Predicted project duration
+  ~ 6 weeks (8 hours/day * 5 days/week * ~6 weeks)
+  
 |Reason|Cost|Description|
 |---|---:|---:|
-|Electricity|7,500 Czk|5 team members * 50 Czk/day * 5 days/week * ~6 weeks|
-|Senior developer|84,000 Czk|350 Czk/hour * 8 hours/day * 5 days/week * ~6 weeks|
-|Business analyst|72,000 Czk|300 Czk/hour * 8 hours/day * 5 days/week * ~6 weeks|
-|Junior developers (x4)|211,200 Czk|4 * 220 Czk/hour * 8 hours/day * 5 days/week * ~6 weeks|
-|IntelliJ IDEA Ultimate Subscription (x4)|51,600 Czk|12,900 Сzk * 4|
-|Enterprise Architect Professional License|4 150 Czk|~199 USD|
-|Total|430,450 Czk||
+|Electricity|**7,500 Czk**|5 team members * 50 Czk/day * 5 days/week * ~6 weeks|
+|Senior developer|**84,000 Czk**|350 Czk/hour * 8 hours/day * 5 days/week * ~6 weeks|
+|Business analyst|**72,000 Czk**|300 Czk/hour * 8 hours/day * 5 days/week * ~6 weeks|
+|Junior developers (x4)|**211,200 Czk**|4 * 220 Czk/hour * 8 hours/day * 5 days/week * ~6 weeks|
+|IntelliJ IDEA Ultimate Subscription (x4)|**51,600 Czk**|12,900 Сzk * 4|
+|Enterprise Architect Professional License|**4 150 Czk**|~199 USD|
+|Total|**430,450 Czk**||
+
+##### Maintenance Cost
+|Reason|Cost (5 years)|Description|
+|---|---:|---:|
+|Server|**~2500 Czk**|2$/Month * 12 * 5|
+|Technical Support|**6000 Czk**|100 Czk/ Month * 12 * 5|
+|Total|**~8500 Czk**||
