@@ -5,28 +5,28 @@ Vize projektu
 
 ### Popis projektu
 Po založení zcela nového divadla a provozování několika velmi úspěšných
-představení TLA se rozhodla dále pokračovat v rozvoje divadla.
+představení TLA se rozhodla pokračovat v rozvoje divadla.
 
 Dnes je skoro nutné mít v provozu pro svůj projekt webovou stránku, 
 která by měla zlepšit vaše informační a reklamní pozici, 
 stejně jako by měla usnadnit splnění a řízení požadavků klientů.
 
 ### Byznys cíle projektu
-- ##### Pro zákazníky (uživatelé) TTW
+- **Pro zákazníky (uživatelé) TTW**
     - Poskytování informace o divadle, představení, kontaktech
     - Oznámení o divadelních zprávách
     - Možnost rezervace místa
     - Sledování své rezervace, lístků, plateb a historii představení
     - Přečtení zpětné vazby od jiných uživatelé
     - Vlastní zpětná vazba
-- ##### Pro byznys
+- **Pro byznys**
     - Snadnější reklama
     - Širší distribuce informací o Divadle TLA a o samotném TLA
     - Sběr dat pro lepší marketing
-- ##### Pro management
+- **Pro management**
     - Sledování rezervace, lístků a klientských dat
     - Získání zpětné vazby
-- ##### Pro finance
+- **Pro finance**
     - Nižší náklady na údržbu: změna procesu prodeje vstupenek na 
     automatický online prodej
     - Zvýšení zisků kvůli snadnějšímu online nákupu vstupenek, rezervace
