@@ -1,4 +1,2 @@
-Welcome to the theater wiki!
-
-- [English pages](Index-en)
+### Welcome to the RIDS wiki!
 - [Czech pages](Index-cz)
