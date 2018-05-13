@@ -1,3 +1,6 @@
-## Struktura projektu
+## Vítáme Vás na stránkách RIDS.
 
-##### [Vision](Vision-cz)
+##### [Business analýza](BA-cz)
+
+[Ke stažení ve formátu .pdf](https://github.com/V00rix/theater/blob/Java/wiki.assets/BA.pdf)
+
