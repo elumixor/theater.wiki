@@ -29,7 +29,8 @@ Ukázka pro mobilní aplikace	13
 Stránka správce	13
 </details>
 
-#Popis projektu
+# Popis projektu
+
 RIDS je projektem, umožňující konkrétnímu divadlu poskytnuti informaci o vlastních představeních. Nejdůležitější části RIDSu je jednoduché zajištění možnosti rezervace místa ke představení online.
 Současný stav
 Poskytování veškeré informaci, rezervace a prodej se koná prostřednictvím sociálních sítě a osobních kontaktů. Počet návštěvníků není vysoký. 
