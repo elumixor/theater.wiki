@@ -5,31 +5,16 @@ Business analýza
 <details open>
 <summary>Obsah</summary>
 <ol>
-<li><a href="#tith">Pookie</a></li>
+<li><a href="#description">Popis projektu</a></li>
+<li><a href="#sense">Zdůvodnění smysluplnosti</a></li>
+<li><a href="#contracter">Charakteristika zadavatele</a></li>
+<li><a href="#businessGoals">Business cíle projektu</a></li>
+<li><a href="#businessRequirements">Business požadavky</a></li>
+<li><a href="#implementation">Návrh implementace</a></li>
+<li><a href="#finance">Finance</a></li>
+<li><a href="#risks">Rizika projektu</a></li>
+<li><a href="#benefits">Přínosy projektu</a></li>
 </ol>
-1. [Popis projektu](#popis projektu)
-Současný stav	2
-Budoucí stav	2
-Zdůvodnění smysluplnosti	2
-Charakteristika zadavatele	2
-Business cíle projektu	2
-Business požadavky	2
-Návrh implementace	3
-Webové stránky divadla + webová aplikace pro správce (manažera)	3
-Technologie:	3
-Finance	4
-Příjmy	4
-Náklady	4
-Počáteční náklady	4
-Údržba applikaci	5
-Rizika projektu	5
-Přínosy projektu	5
-Business Domain Model	6
-Business Process Model	6
-Wireframes	9
-Desktop	9
-Ukázka pro mobilní aplikace	13
-Stránka správce	13
 </details>
 
 # Popis projektu
