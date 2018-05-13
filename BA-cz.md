@@ -4,7 +4,7 @@ Business analýza
 
 <details>
 <summary>Obsah</summary>
-<a href="#pookie">Pookie</a>
+<a href="#tith">Pookie</a>
 1. [Popis projektu](#popis projektu)
 Současný stav	2
 Budoucí stav	2
@@ -76,6 +76,7 @@ Databáze: MySQL
 Server: Apache
 Bude postavený Apache server - host jak webových stránek divadla, tak i aplikaci pro správce. Data budou ukládaná v relační databáze MySql. Budou vytvořena dvě Angular aplikaci: pro klienty a pro správce. Samozřejmnou výhodou je multiplatformnost a snadnost použití. Nasázení novějších verzí  aplikace v budoucnu je v tomto případě dost jednoduche. Nevýhodou je závislost na internetu a velka skupina platform, pro každé z nichž je třeba zajišťovat funkčnost.
 Finance
+### <a name="tith"></a>This is the Heading
 Příjmy
 Vzhledem k lepší reklamě a pohodlnějšímu způsobu prodeje vstupenek očekáváme zvýšení počtu vyprodaných lístků o 20-25%. Zvýšení popularity pak způsobí ještě větší zvýšení popularity. Za aktuální ceny lístku (200,-) a průměrného počtu vyprodaných lístků (50).
 Za  první představení očekáváme tedy:
