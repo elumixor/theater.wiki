@@ -4,7 +4,8 @@ Business analýza
 
 <details>
 <summary>Obsah</summary>
-1. [Popis projektu](#Popis projektu)
+<a href="#pookie">Pookie</a>
+1. [Popis projektu](#popis projektu)
 Současný stav	2
 Budoucí stav	2
 Zdůvodnění smysluplnosti	2
@@ -29,7 +30,7 @@ Ukázka pro mobilní aplikace	13
 Stránka správce	13
 </details>
 
-# Popis projektu
+# Popis projektu
 
 RIDS je projektem, umožňující konkrétnímu divadlu poskytnuti informaci o vlastních představeních. Nejdůležitější části RIDSu je jednoduché zajištění možnosti rezervace místa ke představení online.
 Současný stav
