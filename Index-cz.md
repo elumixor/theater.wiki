@@ -6,7 +6,7 @@
     - Ke stažení ve formátu .xd:
         - [Webová stránka divadla](https://github.com/V00rix/theater/raw/Java/wiki.assets/Theatre.xd)
         - [Stránka správce](https://github.com/V00rix/theater/raw/Java/wiki.assets/TheatreAdmin.xd)
-* [Project v Enterprise Architect](todo: link to EAP project)
+* [Project v Enterprise Architect](https://github.com/V00rix/theater/raw/Java/wiki.assets/EATheater.eap)
 * [Wiki assets](https://github.com/V00rix/theater/tree/Java/wiki.assets)
     * [Diagram tříd](https://github.com/V00rix/theater/raw/Java/wiki.assets/Class-cz.pdf)
     * [Diagram aktivit](https://github.com/V00rix/theater/raw/Java/wiki.assets/Activity-cz.pdf)
