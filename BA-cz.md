@@ -2,9 +2,11 @@
 ###### Rezervační a informační divadelní systém
 Business analýza
 
-<details>
+<details open>
 <summary>Obsah</summary>
-<a href="#tith">Pookie</a>
+<ol>
+<li><a href="#tith">Pookie</a></li>
+</ol>
 1. [Popis projektu](#popis projektu)
 Současný stav	2
 Budoucí stav	2
