@@ -8,8 +8,8 @@
     * Order.F = (conFirmed) potvrzená: správce dostal požadavek, kontaktoval klienta a potvrdil žadost.
     * Order.R = (Rejected) odmitnutá: správce dostal požadavek, potvrzení žádost se ale nepovedlo.
     * Order.C =  (Canceled) stornováná - správce stornoval žádost třeba kvůli souvislé zpravě od klienta.
-* !Session = kontretní akce, na které se hraje určité představení, má úrčitý čas začátku, konce a délku
-* !Performance = “abstraktní” úmělecké dílo (?) představení, má svůj název, popís atd.
+* Session = kontretní akce, na které se hraje určité představení, má úrčitý čas začátku, konce a délku
+* Performance = “abstraktní” úmělecké dílo (?) představení, má svůj název, popís atd.
 * User = uživatel systému (webové stránky). 
 * User.REG = (REGistered) User, který se zaregistroval v systému.
 * Review = recenze: nazor User.REG-a na nějaký Performance, obsahující text a hodnocení (1 - 10). 
