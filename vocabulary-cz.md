@@ -1,10 +1,10 @@
 * Seat = sedadlo, místo v řádě v halu. Stavy:
-    * Seat.H = (Hidden) skrýte, není dostupné pro rezervaci. Jsou pouřivané pro vytvoření specifické polohy a rozmíštěni (offset) dálších sedadl. Ve skutečnosti předpokladáme, že nebude v tom místě sedadlo, ale např. průchod mezí řády. 
+    * Seat.H = (Hidden) skryté, není dostupné pro rezervaci. Jsou použivané pro vytvoření specifické polohy a rozmíštění (offset) dalších sedadel. Ve skutečnosti předpokládáme, že nebude v tom místě sedadlo, ale např. průchod mezí řády. 
     * Seat.B = (Booked) rezervované sedadlo, není dostupné pro dálší rezervací.
-* Layout = poloha a rozmištění sedadl v halu. Hala se skládá z řádů sedadl. Každá řáda ma nějaký počet sedadl. Sedadla na začatku nejsou evidaváné jako samostatné entity. Entity sedadl jsou vytvořeny pokud:
+* Layout = poloha a rozmíštění sedadel v halu. Hala se skládá z řádů sedadel. Každá řada má nějaký počet sedadel. Sedadla na začátku nejsou evidované jako samostatné entity. Entity sedadel jsou vytvořeny pokud:
     * Jsou označené jako 
 * Order = rezervační požadávek. Entita, která popísuje žádost klienta rezerovvat si místo na konkretní seáns. Stávy:
-    * Order.W = (Waiting) čekájící: klient si výbral místa na konkretním seánsu a odeslal požadavek na server k potvrzení správcem. 
+    * Order.W = (Waiting) čekající: klient si vybral místa na konkretním Session a odeslal požadavek na server k potvrzení správcem. 
     * Order.F = (conFirmed) potvrzená: správce dostal požadavek, kontaktoval klienta a potvrdil žadost.
     * Order.R = (Rejected) odmitnutá: správce dostal požadavek, potvrzení žádost se ale nepovedlo.
     * Order.C =  (Canceled) stornováná - správce stornoval žádost třeba kvůli souvislé zpravě od klienta.
