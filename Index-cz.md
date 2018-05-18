@@ -6,12 +6,16 @@
     - Ke stažení ve formátu .xd:
         - [Webová stránka divadla](https://github.com/V00rix/theater/raw/Java/wiki.assets/Theatre.xd)
         - [Stránka správce](https://github.com/V00rix/theater/raw/Java/wiki.assets/TheatreAdmin.xd)
-* **[Project v Enterprise Architect](https://github.com/V00rix/theater/raw/Java/wiki.assets/EATheater.eap)**
+* **[Project v Enterprise Architect](https://github.com/V00rix/theater/raw/Java/wiki.assets/Theater.EAP)**
 * **[Wiki assets](https://github.com/V00rix/theater/tree/Java/wiki.assets)**
-    * [Diagram tříd](https://github.com/V00rix/theater/raw/Java/wiki.assets/Class-cz.pdf)
-    * [Diagram aktivit](https://github.com/V00rix/theater/raw/Java/wiki.assets/Activity-cz.pdf)
-    * [Případy užití](https://github.com/V00rix/theater/raw/Java/wiki.assets/UseCase-cz.pdf)
-    * [Diagram komponent](https://github.com/V00rix/theater/raw/Java/wiki.assets/Components-cz.pdf)
-    * [Diagram nasazení](https://github.com/V00rix/theater/raw/Java/wiki.assets/Deployment-cz.pdf)
-    * [Sekvenční diagram](https://github.com/V00rix/theater/raw/Java/wiki.assets/Sequence-cz.pdf)
+    * [Diagram tříd](https://github.com/V00rix/theater/raw/Java/wiki.assets/Class.pdf)
+    * Diagramy stavů:
+        * [Order](https://github.com/V00rix/theater/raw/Java/wiki.assets/State/Order.pdf)
+        * [Seat](https://github.com/V00rix/theater/raw/Java/wiki.assets/State/Order.pdf)
+        * [State](https://github.com/V00rix/theater/raw/Java/wiki.assets/State/User.pdf)
+    * [Diagram procesů](https://github.com/V00rix/theater/raw/Java/wiki.assets/Process.pdf)
+    * [Případy užití](https://github.com/V00rix/theater/raw/Java/wiki.assets/UseCase.pdf)
+    * [Diagram komponent](https://github.com/V00rix/theater/raw/Java/wiki.assets/Components.pdf)
+    * [Diagram nasazení](https://github.com/V00rix/theater/raw/Java/wiki.assets/Deployment.pdf)
+    * [Sekvenční diagram](https://github.com/V00rix/theater/raw/Java/wiki.assets/Sequence.pdf)
 * **[Slovník pojmů](vocabulary-cz)**
