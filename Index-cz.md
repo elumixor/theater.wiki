@@ -20,4 +20,4 @@
     * [Diagram komponent](https://github.com/V00rix/theater/raw/Java/wiki.assets/Components.pdf)
     * [Diagram nasazení](https://github.com/V00rix/theater/raw/Java/wiki.assets/Deployment.pdf)
     * [Sekvenční diagram](https://github.com/V00rix/theater/raw/Java/wiki.assets/Sequence.pdf)
-* **[Slovník pojmů](vocabulary-cz)**
+* **[Slovník pojmů](Slovník-pojmů)**
