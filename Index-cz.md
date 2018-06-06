@@ -15,7 +15,7 @@
         * [Order](https://github.com/V00rix/theater/raw/Java/wiki.assets/State/Order.pdf)
         * [Seat](https://github.com/V00rix/theater/raw/Java/wiki.assets/State/Order.pdf)
         * [State](https://github.com/V00rix/theater/raw/Java/wiki.assets/State/User.pdf)
-    * [Diagram procesů](https://github.com/V00rix/theater/raw/Java/wiki.assets/Process.pdf)
+    * [Diagram procesů](https://github.com/V00rix/theater/tree/Java/wiki.assets/Process)
     * [Případy užití](https://github.com/V00rix/theater/raw/Java/wiki.assets/UseCase.pdf)
     * [Diagram komponent](https://github.com/V00rix/theater/raw/Java/wiki.assets/Components.pdf)
     * [Diagram nasazení](https://github.com/V00rix/theater/raw/Java/wiki.assets/Deployment.pdf)
