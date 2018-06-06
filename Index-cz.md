@@ -2,6 +2,8 @@
 
 * **[Business analýza](BA-cz)**
     - [Ke stažení ve formátu .pdf](https://github.com/V00rix/theater/raw/Java/wiki.assets/BA-cz.pdf)
+* **[Detailní analýza](https://github.com/V00rix/theater/blob/Java/wiki.assets/DetailniAnalyza.pdf)**
+    - [Ke stažení ve formátu .pdf](https://github.com/V00rix/theater/raw/Java/wiki.assets/DetailniAnalyza.pdf)
 * **[Systémové požadavky](https://github.com/V00rix/theater/blob/Java/wiki.assets/FR.pdf)**
     - [Ke stažení ve formátu .pdf](https://github.com/V00rix/theater/raw/Java/wiki.assets/BA-cz.pdf)
 * **[Wireframes](todo: link to XD prototypes)**
