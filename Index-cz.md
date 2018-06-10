@@ -1,6 +1,6 @@
 # Vítáme Vás na stránkách RIDS.
 
-* **[Business analýza](BA-cz)**
+* **[Business analýza](BA-cz)** [Pholédnutí](https://github.com/V00rix/theater/blob/Java/wiki.assets/BA-cz.pdf)
     - [Ke stažení ve formátu .pdf](https://github.com/V00rix/theater/raw/Java/wiki.assets/BA-cz.pdf)
 * **[Detailní analýza](https://github.com/V00rix/theater/blob/Java/wiki.assets/DetailniAnalyza.pdf)**
     - [Ke stažení ve formátu .pdf](https://github.com/V00rix/theater/raw/Java/wiki.assets/DetailniAnalyza.pdf)
